@@ -21,7 +21,7 @@ github: fukiy
 orcid: 0009-0000-7092-9825
 researchmap: fyoko
 # twitter: your_twitter_id  # Do not include the '@' symbol
-linkedin: www.linkedin.com/in/fuki-yokoyama-8941862aa
+linkedin: https://www.linkedin.com/in/fuki-yokoyama-8941862aa/
 
 short_bio_text_justify: false
 short_bio_ja: >-
@@ -37,24 +37,24 @@ portrait_url: /assets/images/photos/portrait.jpg
 education:
 - name_ja: 立命館大学
   name_en: Ritsumeikan University
-  position_ja: 社会学研究科 応用社会学専攻
-  position_en: Applied Sociology, Graduate School of Sociology
+  position_ja: 社会学研究科
+  position_en: Graduate School of Sociology
   date_ja: 2025年4月 〜 現在
   date_en: Apr. 2025 - present
 - name_ja: 立命館大学
   name_en: Ritsumeikan University
   position_ja: 産業社会学部 現代社会学科
-  position_en: Department of Social Sciences, College of Social Sciences
+  position_en: College of Social Sciences
   date_ja: 2021年4月 〜 2025年3月
   date_en: Apr. 2021 - Mar. 2025
 
 awards:
 - name_ja: 2年次対象成績優秀者奨学金(立命館大学大学院)
-  name_en: Academic Excellence Scholarship for 2nd Year, Graduate School, Ritsumeikan University
+  name_en: Academic Excellence Scholarship for 2nd Year, Ritsumeikan University
   date_ja: 2026年5月
   date_en: May 2026
-- name_ja: リサーチプロポーザルコンテスト 敢闘賞(立命館大学大学院キャリアパス推進室)
-  name_en: Fighting-spirit Award, Research Proposal Contest, Graduate Student Career Path Support Center, Ritsumeikan University
+- name_ja: リサーチプロポーザルコンテスト 敢闘賞(立命館大学大学院室)
+  name_en: Fighting-spirit Award, Research Proposal Contest, Ritsumeikan University
   date_ja: 2025年10月
   date_en: Oct. 2025
 - name_ja: 岡本茂樹奨学金 奨励賞(立命館大学産業社会学部)
@@ -62,6 +62,6 @@ awards:
   date_ja: 2025年3月
   date_en: Mar. 2025
 - name_ja: 1年次対象成績優秀者奨学金(立命館大学大学院)
-  name_en: Academic Excellence Scholarship for 1st Year of Enrollment, Graduate School, Ritsumeikan University
+  name_en: Academic Excellence Scholarship for 1st Year of Enrollment, Ritsumeikan University
   date_ja: 2024年7月
   date_en: Jul. 2024
