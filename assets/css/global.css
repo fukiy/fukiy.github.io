@@ -1,8 +1,15 @@
 @charset "utf-8";
 body {
-    font-family: "Lato", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", Meiryo, sans-serif;
+    font-family: "Lato", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
     font-weight: 400;
     padding-top: 5.0rem;
+}
+
+/* 見出しと左上の名前は明朝体 / Serif for headings and the site name */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.navbar-brand {
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
 }
 
 h1, h2, h3, h4, h5, h6,
