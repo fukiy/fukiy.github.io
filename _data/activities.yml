@@ -10,12 +10,23 @@
 - heading_ja: 授業補助(ティーチング・アシスタント)
   heading_en: Teaching Assistantships
   items:
+  - name: Academic Skills 1
+    detail_ja: 立命館大学
+    detail_en: Ritsumeikan University
+    date_ja: 2026年9月 〜 現在
+    date_en: Sep. 2026 - present
   - name_ja: 社会保障政策
     name_en: Policy for Social Security
     detail_ja: 立命館大学産業社会学部
     detail_en: College of Social Sciences, Ritsumeikan University
     date_ja: 2025年9月 〜 現在
     date_en: Sep. 2025 - present
+  - name_ja: 異文化理解フィールドワーク(台湾)
+    name_en: Fieldwork Study for Understanding Multiculturalism (Taiwan)
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2026年9月
+    date_en: Sep. 2026
   - name_ja: 入門社会学
     name_en: Introduction to Sociological Studies
     detail_ja: 立命館大学産業社会学部
