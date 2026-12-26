@@ -1,57 +1,75 @@
-# プロフィール / Profile
+# プロフィール / Profile (出典: https://researchmap.jp/fyoko)
 #
 # 名前の最後が _ja の項目は日本語ページ、_en の項目は英語ページに表示されます。
-# 何も付かない項目(email など)は両方のページで共通です。
-# 【】と [ ] で囲まれた部分は仮の文章です。ご自身の内容に書き換えてください。
+# 何も付かない項目は両方のページで共通です。先頭に # がある行は表示されません。
 
-primary_name_ja: "【お名前】"
-primary_name_en: "[Your Name]"
-navbar_name_ja: "【お名前】"
-navbar_name_en: "[Your Name]"
+primary_name_ja: 横山 楓樹
+primary_name_en: Fuki Yokoyama
+navbar_name_ja: 横山 楓樹
+navbar_name_en: Fuki Yokoyama
 
 positions:
-- name_ja: 【職名・学年】
-  name_en: "[Title or Position]"
-- name_ja: 【所属】
-  name_en: "[Affiliation]"
-  # logo: /assets/images/badges/your-logo.png  # Logo is optional
+- name_ja: 立命館大学大学院 社会学研究科
+  name_en: Graduate School of Sociology, Ritsumeikan University
 
-email: "your@email.com"
+# メールアドレスを載せるときは、次の行の # を外して書き換えてください。
+# email: "your@email.com"
 # cv_link_ja: /assets/files/cv_ja.pdf
 # cv_link_en: /assets/files/cv_en.pdf
 # gscholar: your-google-scholar-id
 github: fukiy
+orcid: 0009-0000-7092-9825
+researchmap: fyoko
 # twitter: your_twitter_id  # Do not include the '@' symbol
 # linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
 
 short_bio_text_justify: false
 short_bio_ja: >-
-  <p>【ここに日本語の自己紹介が入ります。研究分野、現在の所属、取り組んでいるテーマなど。】</p>
+  <p>立命館大学大学院社会学研究科の大学院生です。専門は福祉社会学、比較福祉国家研究です。</p>
+  <p>福祉国家、社会的投資、社会保障、比較社会政策に関心があり、社会的投資や積極的労働市場政策に対する人々の態度を、不安定労働者と制度的要因に着目して研究しています。</p>
 short_bio_en: >-
-  <p>[Your English bio goes here: research field, current affiliation, and topics you work on.]</p>
+  <p>I am a graduate student at the Graduate School of Sociology, Ritsumeikan University, working in welfare sociology and comparative welfare state research.</p>
+  <p>My interests include the welfare state, social investment, social security, and comparative social policy. I study public attitudes towards social investment and active labour market policies, with a focus on precarious workers and institutional factors.</p>
 
-portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption_ja: 仮の写真(撮影:Manja Vitolic / Unsplash)
-portrait_caption_en: Placeholder photo by Manja Vitolic on Unsplash
+# 写真を載せるときは、画像を assets/images/photos/ に置き、次の行の # を外してください。
+# portrait_url: /assets/images/photos/portrait.jpg
 
 education:
-- name_ja: 【大学名】
-  name_en: "[University]"
-  position_ja: 【研究科・専攻、学位】
-  position_en: "[Department, Degree]"
-  date_ja: 【20XX年X月 〜 現在】
-  date_en: "[Mon. 20XX - present]"
+- name_ja: 立命館大学大学院
+  name_en: Ritsumeikan University
+  position_ja: 社会学研究科 応用社会学専攻
+  position_en: Applied Sociology, Graduate School of Sociology
+  date_ja: 2025年4月 〜 現在
+  date_en: Apr. 2025 - present
+- name_ja: 立命館大学
+  name_en: Ritsumeikan University
+  position_ja: 産業社会学部 現代社会学科、学士(社会学)
+  position_en: Department of Social Sciences, College of Social Sciences<br/>Bachelor of Arts in Social Sciences
+  date_ja: 2021年4月 〜 2025年3月
+  date_en: Apr. 2021 - Mar. 2025
 
-# experience:
-# - name_ja: 【勤務先】
-#   name_en: "[Organization]"
-#   position_ja: 【職名】
-#   position_en: "[Position]"
-#   date_ja: 【期間】
-#   date_en: "[Period]"
+experience:
+- name_ja: 立命館大学 産業社会学部
+  name_en: College of Social Sciences, Ritsumeikan University
+  position_ja: ティーチング・アシスタント
+  position_en: Teaching Assistant
+  date_ja: 2025年4月 〜 現在
+  date_en: Apr. 2025 - present
 
 awards:
-- name_ja: 【受賞名】
-  name_en: "[Award name]"
-  date: 20XX
+- name_ja: 2年次対象成績優秀者奨学金(立命館大学大学院)
+  name_en: Academic Excellence Scholarship for 2nd Year, Graduate School, Ritsumeikan University
+  date_ja: 2026年5月
+  date_en: May 2026
+- name_ja: リサーチプロポーザルコンテスト 敢闘賞(立命館大学大学院キャリアパス推進室)
+  name_en: Fighting-spirit Award, Research Proposal Contest, Graduate Student Career Path Support Center, Ritsumeikan University
+  date_ja: 2025年10月
+  date_en: Oct. 2025
+- name_ja: 岡本茂樹奨学金 奨励賞(立命館大学産業社会学部)
+  name_en: Encouragement Award, Shigeki Okamoto Scholarship, College of Social Sciences, Ritsumeikan University
+  date_ja: 2025年3月
+  date_en: Mar. 2025
+- name_ja: 1年次対象成績優秀者奨学金(立命館大学大学院)
+  name_en: Academic Excellence Scholarship for 1st Year of Enrollment, Graduate School, Ritsumeikan University
+  date_ja: 2024年7月
+  date_en: Jul. 2024

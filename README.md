@@ -18,11 +18,15 @@ A GitHub Pages (Jekyll) template for personal academic website. Click [here](htt
 | --- | --- | --- |
 | 名前・所属・自己紹介・学歴 | `_data/profile.yml` | `_ja` が日本語、`_en` が英語 |
 | お知らせ | `_news/` | `title` が英語、`title_ja` が日本語 |
-| 業績 | `_publications/` | `title` / `abstract` が英語、`title_ja` / `abstract_ja` が日本語 |
+| 学会発表・講演 | `_data/presentations.yml` | 新しいものを上に追加 |
+| 研究プロジェクト・授業補助・所属学会・委員 | `_data/activities.yml` | `_ja` が日本語、`_en` が英語 |
+| 論文・書評 | `_publications/` | `title` / `abstract` が英語、`title_ja` / `abstract_ja` が日本語 |
 | 共著者名 | `_data/authors.yml` | `name` が英語、`name_ja` が日本語 |
 | ブログ | `_posts/` | `lang: ja` か `lang: en` を書く。書かなければ両方に表示。翻訳どうしは同じ `ref` を付けると切り替えでつながる |
 | ギャラリー | `_showcase/` | ブログと同じく `lang` で出し分け |
 | 見出しやボタンの文言 | `_data/i18n.yml` | `ja` と `en` |
+
+ブログとギャラリーは、いまは非公開です。公開するときは、`blog.html` と `en/blog.html`(ギャラリーは `showcase.html` と `en/showcase.html`)の `published: false` の行を消し、`_data/navigation.yml` にメニューを追加してください。
 
 日本語の項目がないときは、`_ja` の付かない項目がそのまま表示されます。
 

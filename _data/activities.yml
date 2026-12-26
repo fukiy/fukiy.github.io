@@ -1,0 +1,77 @@
+# 「活動」ページの内容。_ja が日本語ページ、_en が英語ページ。何も付けなければ共通です。
+- heading_ja: 研究プロジェクト
+  heading_en: Research Projects
+  items:
+  - name: International Survey on Triple Transition (ISTT) Research
+    detail_ja: Yonsei University, Institute for Welfare State Research (IWSR)。統計分析のためのデータ準備を担当
+    detail_en: Yonsei University, Institute for Welfare State Research (IWSR). Data preparation for statistical analysis
+    date_ja: 2026年2月 〜 現在
+    date_en: Feb. 2026 - present
+- heading_ja: 授業補助(ティーチング・アシスタント)
+  heading_en: Teaching Assistantships
+  items:
+  - name_ja: キャリア形成特殊講義
+    name_en: Special Lectures in Career Design
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2026年9月 〜 現在
+    date_en: Sep. 2026 - present
+  - name: Academic Skills 1
+    detail_ja: 立命館大学
+    detail_en: Ritsumeikan University
+    date_ja: 2026年9月 〜 現在
+    date_en: Sep. 2026 - present
+  - name_ja: 社会保障政策
+    name_en: Policy for Social Security
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2025年9月 〜 現在
+    date_en: Sep. 2025 - present
+  - name_ja: 異文化理解フィールドワーク(台湾)
+    name_en: Fieldwork Study for Understanding Multiculturalism (Taiwan)
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2026年9月
+    date_en: Sep. 2026
+  - name_ja: 入門社会学
+    name_en: Introduction to Sociological Studies
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2025年4月 〜 2026年7月
+    date_en: Apr. 2025 - Jul. 2026
+  - name_ja: 現代と福祉
+    name_en: Modernity and Welfare
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2025年4月 〜 2026年7月
+    date_en: Apr. 2025 - Jul. 2026
+  - name_ja: ゼミナール
+    name_en: Seminar
+    detail_ja: 立命館大学産業社会学部
+    detail_en: College of Social Sciences, Ritsumeikan University
+    date_ja: 2025年4月 〜 2026年3月
+    date_en: Apr. 2025 - Mar. 2026
+- heading_ja: 所属学会
+  heading_en: Professional Memberships
+  items:
+  - name: International Sociological Association
+    date_ja: 2026年6月 〜 現在
+    date_en: Jun. 2026 - present
+  - name: International Sociological Association, Research Committee on Poverty, Social Welfare and Social Policy (RC19)
+    date_ja: 2026年6月 〜 現在
+    date_en: Jun. 2026 - present
+  - name_ja: 社会政策学会
+    name_en: Japan Association for Social Policy Studies
+    date_ja: 2025年7月 〜 現在
+    date_en: Jul. 2025 - present
+  - name_ja: 福祉社会学会
+    name_en: Japan Welfare Sociology Association
+    date_ja: 2025年6月 〜 現在
+    date_en: Jun. 2025 - present
+- heading_ja: 委員
+  heading_en: Committee Memberships
+  items:
+  - name_ja: 立命館大学産業社会学会 執行委員
+    name_en: Executive Committee Member, The Association of Social Sciences, Ritsumeikan University
+    date_ja: 2025年4月 〜 現在
+    date_en: Apr. 2025 - present

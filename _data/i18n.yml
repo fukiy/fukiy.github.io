@@ -9,6 +9,9 @@ ja:
   awards: 受賞歴
   news: お知らせ
   selected_publications: 主な業績
+  presentations: 学会発表・講演
+  invited: 招待
+  accepted: 採択済み
   view_all: すべて見る
   all_publications: 業績一覧
   equal_contribution: 同等の貢献
@@ -29,6 +32,9 @@ en:
   awards: Honors & Awards
   news: News
   selected_publications: Selected Publications
+  presentations: Presentations
+  invited: Invited
+  accepted: Accepted
   view_all: view all
   all_publications: All publications
   equal_contribution: equal contribution

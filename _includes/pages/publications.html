@@ -12,6 +12,7 @@
             {% endfor %}
         </div>
         {% endfor %}
+        {% if site.data.presentations %}{% include widgets/presentation_list.html %}{% endif %}
     </div>
 
     <div class="col-2 d-none d-lg-block">
@@ -19,6 +20,9 @@
             {% for year in pubs_by_year %}
             <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
             {% endfor %}
+            {% if site.data.presentations %}
+            <a class="nav-link d-block" href="#presentations">{{ t.presentations }}</a>
+            {% endif %}
         </div>
     </div>
 

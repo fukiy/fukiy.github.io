@@ -35,6 +35,7 @@
                     </div>
                 </div>
 
+                {% if site.data.profile.email %}
                 <div class="row small">
                     <div class="col text-center">
                         <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
@@ -42,6 +43,7 @@
                         </a>
                     </div>
                 </div>
+                {% endif %}
 
                 <div class="row pt-2">
                     <div class="col text-center h4">
@@ -78,6 +80,9 @@
                         <a class="px-1 no-break" target="_blank" href="https://orcid.org/{{ site.data.profile.orcid }}">
                             <i class="fab fa-orcid"></i>
                         </a>
+                        {% endif %}
+                        {% if site.data.profile.researchmap %}
+                        <a class="px-1 no-break" target="_blank" href="https://researchmap.jp/{{ site.data.profile.researchmap }}?lang={{ lang }}" title="researchmap" aria-label="researchmap"><i class="fas fa-address-card"></i></a>
                         {% endif %}
                     </div>
                 </div>
