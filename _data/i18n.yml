@@ -17,6 +17,7 @@ ja:
   equal_contribution: 同等の貢献
   corresponding_author: 責任著者
   read_more: 続きを読む
+  no_posts: 記事は準備中です。
   toc: 目次
   last_updated: 最終更新
   date_long: "%Y年%-m月%-d日"
@@ -40,6 +41,7 @@ en:
   equal_contribution: equal contribution
   corresponding_author: corresponding author
   read_more: Read more
+  no_posts: Posts are coming soon.
   toc: Table of Contents
   last_updated: Last updated
   date_long: "%B %d, %Y"

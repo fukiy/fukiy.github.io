@@ -4,13 +4,21 @@ pages:
 - name: Home
   name_ja: ホーム
   url: /
+- name: Research
+  name_ja: 研究
+  url: /research
 - name: Publications
   name_ja: 業績
   url: /publications
+- name: Blog
+  name_ja: ブログ
+  url: /blog
+- name: Teaching
+  name_ja: 教育
+  url: /teaching
 - name: Activities
   name_ja: 活動
   url: /activities
-# ブログを始めるときは、blog.html と en/blog.html の "published: false" の行を消し、次の3行の # を外してください。
-# - name: Blog
-#   name_ja: ブログ
-#   url: /blog
+- name: Contact
+  name_ja: 連絡
+  url: /contact

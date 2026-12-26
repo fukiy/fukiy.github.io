@@ -1,5 +1,5 @@
 {%- include lang.html -%}
-<h2 class="pt-4" id="presentations">{{ t.presentations }}</h2>
+<h2 class="h4 pt-4" id="presentations">{{ t.presentations }}</h2>
 <div class="bg-white shadow-sm rounded-xl px-4 py-2">
     {% for item in site.data.presentations %}
     {% assign place = item[place_key] | default: item.place %}

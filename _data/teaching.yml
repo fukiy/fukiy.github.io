@@ -1,12 +1,4 @@
-# 「活動」ページの内容。_ja が日本語ページ、_en が英語ページ。何も付けなければ共通です。
-- heading_ja: 研究プロジェクト
-  heading_en: Research Projects
-  items:
-  - name: International Survey on Triple Transition (ISTT) Research
-    detail_ja: Yonsei University, Institute for Welfare State Research (IWSR)。統計分析のためのデータ準備を担当
-    detail_en: Yonsei University, Institute for Welfare State Research (IWSR). Data preparation for statistical analysis
-    date_ja: 2026年2月 〜 現在
-    date_en: Feb. 2026 - present
+# 「教育」ページの内容。_ja が日本語ページ、_en が英語ページ。何も付けなければ共通です。
 - heading_ja: TA
   heading_en: Teaching Assistantships
   items:

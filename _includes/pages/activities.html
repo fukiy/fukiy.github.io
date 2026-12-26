@@ -1,20 +1,5 @@
-{%- include lang.html -%}
 <div class="row">
     <div class="col-12">
-        {% for section in site.data.activities %}
-        <h2 class="h4 pt-4">{{ section[heading_key] | default: section.heading }}</h2>
-        <div class="bg-white shadow-sm rounded-xl px-4 py-2">
-            {% for item in section.items %}
-            <div class="d-sm-flex py-2 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
-                <div class="pr-3">
-                    <div>{{ item[name_key] | default: item.name }}</div>
-                    {% assign detail = item[detail_key] | default: item.detail %}
-                    {% if detail %}<div class="small text-muted">{{ detail }}</div>{% endif %}
-                </div>
-                <div class="ml-auto small text-muted no-break">{{ item[date_key] | default: item.date }}</div>
-            </div>
-            {% endfor %}
-        </div>
-        {% endfor %}
+        {% include widgets/presentation_list.html %}
     </div>
 </div>
