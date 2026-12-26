@@ -25,12 +25,15 @@ linkedin: fuki-yokoyama-8941862aa
 
 short_bio_text_justify: false
 short_bio_ja: >-
-  <p>立命館大学大学院社会学研究科の大学院生です。専門は福祉社会学、比較福祉国家研究です。</p>
-  <p>福祉国家、社会的投資、社会保障、比較社会政策に関心があり、社会的投資や積極的労働市場政策に対する人々の態度を、不安定労働者と制度的要因に着目して研究しています。</p>
+  <p>専門は態度研究、福祉社会学、比較福祉国家研究です。</p>
+  <p>統計学的手法を用いて、社会政策、社会の変動に対する人々の態度とその規定要因を分析しています。</p>
+  <p>最近では、社会的投資や積極的労働市場政策に対する人びとの態度に注目しています。</p>
+  <p>態度の規定要因を分析するにとどまらず、「我々が制度にいかに拘束されているか」を詳らかにすることを常に重視しています。</p>
 short_bio_en: >-
-  <p>I am a graduate student at the Graduate School of Sociology, Ritsumeikan University, working in welfare sociology and comparative welfare state research.</p>
-  <p>My interests include the welfare state, social investment, social security, and comparative social policy. I study public attitudes towards social investment and active labour market policies, with a focus on precarious workers and institutional factors.</p>
-
+ <p>I am a graduate student at the Graduate School of Sociology, Ritsumeikan University, Kyoto, Japan. My research interests lie in welfare attitudes, welfare sociology, and comparative welfare state research.</p>
+ <p>Using statistical methods, I examine public attitudes towards social policy and social mobility, as well as the determinants of these attitudes.</p>
+ <p>Recently, I have been focusing on social investment and active labour market policies (ALMPs).</p>
+ <p>A central concern of my modelling work is to elucidate the extent to which, and the ways in which, welfare regimes and institutions constrain individuals.</p>
 # Picture
 portrait_url: /assets/images/portrait.jpg
 
@@ -53,7 +56,7 @@ awards:
   name_en: Academic Excellence Scholarship for 2nd Year, Ritsumeikan University
   date_ja: 2026年5月
   date_en: May 2026
-- name_ja: リサーチプロポーザルコンテスト 敢闘賞(立命館大学大学院室)
+- name_ja: リサーチプロポーザルコンテスト 敢闘賞(立命館大学大学院)
   name_en: Fighting-spirit Award, Research Proposal Contest, Ritsumeikan University
   date_ja: 2025年10月
   date_en: Oct. 2025
