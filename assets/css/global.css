@@ -1,6 +1,6 @@
 @charset "utf-8";
 body {
-    font-family: "Lato", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
     font-weight: 400;
     padding-top: 5.0rem;
 }
@@ -9,12 +9,13 @@ body {
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6,
 .navbar-brand {
-    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-family: "Newsreader", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
 }
 
 h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
-    font-weight: 700;
+.h1, .h2, .h3, .h4, .h5, .h6,
+.navbar-brand strong {
+    font-weight: 600;
 }
 
 .card {
@@ -96,7 +97,7 @@ div.lazy {
 }
 
 .email-text {
-    font-family: Source Code Pro, monospace;
+    font-family: "IBM Plex Mono", Menlo, monospace;
 }
 
 .carousel button {
@@ -164,4 +165,48 @@ div.lazy {
 :lang(ja) mark i,
 :lang(ja) .footer i {
     font-style: normal;
+}
+
+/* 雑誌名や学会名。欧文だけ斜体にし、日本語は立てたまま表示する。
+   Journal and event names: Latin in true italics, Japanese stays upright. */
+main em,
+main i:not([class]),
+main i.upright,
+.heading-en {
+    font-family: "Newsreader", "Noto Serif JP", "Hiragino Mincho ProN", serif;
+    font-style: italic;
+    font-synthesis: none;
+}
+
+main i.upright {
+    font-style: normal;
+}
+
+:lang(ja) .navbar-brand {
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+/* 日本語の見出しに添える英語 / English beside a Japanese heading */
+.heading-en {
+    margin-left: 0.5em;
+    font-size: max(0.7em, 13px);
+    font-weight: 400;
+    color: #6c757d;
+}
+
+/* 日付や細かい注記 / Dates and small notes */
+.date,
+main .date em,
+.footer i:not([class]) {
+    font-family: "IBM Plex Mono", "Noto Sans JP", Menlo, monospace;
+    font-size: 0.95em;
+    font-style: normal;
+}
+
+.text-profile-bio {
+    line-height: 1.75;
+}
+
+:lang(ja) .text-profile-bio {
+    line-height: 1.9;
 }
