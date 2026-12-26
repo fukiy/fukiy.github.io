@@ -13,7 +13,7 @@ positions:
   name_en: Graduate School of Sociology, Ritsumeikan University
 
 # メールアドレスを載せるときは、次の行の # を外して書き換えてください。
-# email: "your@email.com"
+email: "so1149ee@ed.ritsumei.ac.jp"
 # cv_link_ja: /assets/files/cv_ja.pdf
 # cv_link_en: /assets/files/cv_en.pdf
 # gscholar: your-google-scholar-id
@@ -21,7 +21,7 @@ github: fukiy
 orcid: 0009-0000-7092-9825
 researchmap: fyoko
 # twitter: your_twitter_id  # Do not include the '@' symbol
-# linkedin: your-linked-in-id
+linkedin: www.linkedin.com/in/fuki-yokoyama-8941862aa
 
 short_bio_text_justify: false
 short_bio_ja: >-
@@ -31,8 +31,8 @@ short_bio_en: >-
   <p>I am a graduate student at the Graduate School of Sociology, Ritsumeikan University, working in welfare sociology and comparative welfare state research.</p>
   <p>My interests include the welfare state, social investment, social security, and comparative social policy. I study public attitudes towards social investment and active labour market policies, with a focus on precarious workers and institutional factors.</p>
 
-# 写真を載せるときは、画像を assets/images/photos/ に置き、次の行の # を外してください。
-# portrait_url: /assets/images/photos/portrait.jpg
+# Picture
+portrait_url: /assets/images/photos/portrait.jpg
 
 education:
 - name_ja: 立命館大学大学院
