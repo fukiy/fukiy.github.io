@@ -6,6 +6,7 @@ pub:            "Nature Communications"
 pub_date:       "2023"
 abstract: >-
   Cover image is a photo by Thomas Renaud on Unsplash. The abstract of the publication is meant to be a TLDR (very brief summary with 1~2 sentences) of your paper.
+abstract_ja: (サンプル)ここに論文の概要を日本語で1〜2文で書きます。
 cover:          /assets/images/covers/cover1.jpg
 authors:
 - Your Name*

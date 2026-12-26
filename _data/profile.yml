@@ -1,58 +1,57 @@
-primary_name: "Your Name"
-secondary_name: ""
-navbar_name: "Your Name"
+# プロフィール / Profile
+#
+# 名前の最後が _ja の項目は日本語ページ、_en の項目は英語ページに表示されます。
+# 何も付かない項目(email など)は両方のページで共通です。
+# 【】と [ ] で囲まれた部分は仮の文章です。ご自身の内容に書き換えてください。
+
+primary_name_ja: "【お名前】"
+primary_name_en: "[Your Name]"
+navbar_name_ja: "【お名前】"
+navbar_name_en: "[Your Name]"
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
-
+- name_ja: 【職名・学年】
+  name_en: "[Title or Position]"
+- name_ja: 【所属】
+  name_en: "[Affiliation]"
+  # logo: /assets/images/badges/your-logo.png  # Logo is optional
 
 email: "your@email.com"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
-twitter: your_twitter_id  # Do not include the '@' symbol
+# cv_link_ja: /assets/files/cv_ja.pdf
+# cv_link_en: /assets/files/cv_en.pdf
+# gscholar: your-google-scholar-id
+github: fukiy
+# twitter: your_twitter_id  # Do not include the '@' symbol
 # linkedin: your-linked-in-id
 # orcid: 0000-0000-0000-0000
 
 short_bio_text_justify: false
-short_bio: >-
-  <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
-  </p>
-  <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
-  </p>
+short_bio_ja: >-
+  <p>【ここに日本語の自己紹介が入ります。研究分野、現在の所属、取り組んでいるテーマなど。】</p>
+short_bio_en: >-
+  <p>[Your English bio goes here: research field, current affiliation, and topics you work on.]</p>
 
 portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+portrait_caption_ja: 仮の写真(撮影:Manja Vitolic / Unsplash)
+portrait_caption_en: Placeholder photo by Manja Vitolic on Unsplash
 
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
-  position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
+- name_ja: 【大学名】
+  name_en: "[University]"
+  position_ja: 【研究科・専攻、学位】
+  position_en: "[Department, Degree]"
+  date_ja: 【20XX年X月 〜 現在】
+  date_en: "[Mon. 20XX - present]"
 
 # experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+# - name_ja: 【勤務先】
+#   name_en: "[Organization]"
+#   position_ja: 【職名】
+#   position_en: "[Position]"
+#   date_ja: 【期間】
+#   date_en: "[Period]"
 
 awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+- name_ja: 【受賞名】
+  name_en: "[Award name]"
+  date: 20XX

@@ -1,17 +1,22 @@
+{%- include lang.html -%}
+{%- include other_lang_url.html -%}
 <nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        <a class="navbar-brand"><strong>{{ site.data.profile[navbar_name_key] | default: site.data.profile.navbar_name }}</strong></a>
         <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fas fa-map"></i> Menu
+            <i class="fas fa-map"></i> {{ t.menu }}
         </button>
 
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto">
                 {% for item in site.data.navigation.pages %}
                 <li class="nav-item {% if item.name == page.navbar_title or include.active_page == item.name %}active{% endif %}">
-                    <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.name }}</a>
+                    <a class="nav-link" href="{{ item.url | prepend: prefix | relative_url }}">{{ item[name_key] | default: item.name }}</a>
                 </li>
                 {% endfor %}
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}"><i class="fas fa-globe"></i> {{ site.data.i18n[other_lang].switch_label }}</a>
+                </li>
             </ul>
         </div>
     </div>

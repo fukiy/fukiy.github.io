@@ -1,0 +1,24 @@
+{%- comment -%}
+Sets the language variables used by every layout, page and widget:
+  lang    language of the current page ("ja" or "en")
+  prefix  URL prefix of that language ("" for the default language, otherwise e.g. "/en")
+  t       fixed labels in that language (from _data/i18n.yml)
+  *_key   field names for that language, e.g. title_key = "title_ja".
+          A missing field falls back to the plain name, e.g. "title".
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.default_lang -%}
+{%- assign prefix = "" -%}
+{%- if lang != site.default_lang -%}{%- assign prefix = lang | prepend: "/" -%}{%- endif -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign name_key = "name_" | append: lang -%}
+{%- assign dept_key = "dept_" | append: lang -%}
+{%- assign position_key = "position_" | append: lang -%}
+{%- assign date_key = "date_" | append: lang -%}
+{%- assign title_key = "title_" | append: lang -%}
+{%- assign abstract_key = "abstract_" | append: lang -%}
+{%- assign primary_name_key = "primary_name_" | append: lang -%}
+{%- assign secondary_name_key = "secondary_name_" | append: lang -%}
+{%- assign navbar_name_key = "navbar_name_" | append: lang -%}
+{%- assign short_bio_key = "short_bio_" | append: lang -%}
+{%- assign cv_link_key = "cv_link_" | append: lang -%}
+{%- assign portrait_caption_key = "portrait_caption_" | append: lang -%}

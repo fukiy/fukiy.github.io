@@ -8,6 +8,7 @@ pub:            "International Conference on Learning Representations (ICLR)"
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 pub_date:       "2023"
 
+abstract_ja: (サンプル)ここに論文の概要を日本語で1〜2文で書きます。
 abstract: >-
   When the cover image is not provided, it will generate a random colorful bubble images as the cover image using the <code>bubble_visual_hash.js</code> script.
 # cover:          /assets/images/covers/cover3.jpg

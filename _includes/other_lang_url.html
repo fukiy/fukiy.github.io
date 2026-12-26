@@ -1,0 +1,25 @@
+{%- comment -%}
+Sets other_lang and other_url: the same page in the other language.
+A blog post links to the post with the same "ref"; without one, to the other blog list.
+Requires lang.html to be included first.
+{%- endcomment -%}
+{%- assign other_lang = "en" -%}
+{%- if lang == "en" -%}{%- assign other_lang = "ja" -%}{%- endif -%}
+{%- assign other_prefix = "" -%}
+{%- if other_lang != site.default_lang -%}{%- assign other_prefix = other_lang | prepend: "/" -%}{%- endif -%}
+{%- assign has_translation = true -%}
+{%- if page.collection == "posts" -%}
+    {%- assign has_translation = false -%}
+    {%- assign other_url = other_prefix | append: "/blog" -%}
+    {%- if page.ref -%}
+        {%- assign translated = site.posts | where: "ref", page.ref | where: "lang", other_lang | first -%}
+        {%- if translated -%}
+            {%- assign other_url = translated.url | remove: ".html" -%}
+            {%- assign has_translation = true -%}
+        {%- endif -%}
+    {%- endif -%}
+{%- else -%}
+    {%- assign base_url = page.url | remove: ".html" -%}
+    {%- if prefix != "" -%}{%- assign base_url = base_url | remove_first: prefix -%}{%- endif -%}
+    {%- assign other_url = other_prefix | append: base_url -%}
+{%- endif -%}

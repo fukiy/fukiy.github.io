@@ -1,3 +1,4 @@
+{%- include lang.html -%}
 <div class="row sticky-top" style="top: 80px">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
@@ -12,7 +13,7 @@
                                 class="figure-img img-fluid" 
                                 data-toggle="tooltip" 
                                 data-placement="top" 
-                                title="{{ site.data.profile.portrait_caption }}">
+                                title="{{ site.data.profile[portrait_caption_key] | default: site.data.profile.portrait_caption }}">
                         </div>
                         <div class="mb-3 d-md-none text-center">
                             <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="Portrait">
@@ -22,14 +23,14 @@
                 </div>
                 <div class="row">
                     <div class="col text-center h4">
-                        {{ site.data.profile.primary_name }}
+                        {{ site.data.profile[primary_name_key] | default: site.data.profile.primary_name }}
                     </div>
                 </div>
 
                 <div class="row small">
                     <div class="col text-center">
                         {% for position in site.data.profile.positions %}
-                        {{ position.name }}<br/>
+                        {{ position[name_key] | default: position.name }}<br/>
                         {% endfor %}
                     </div>
                 </div>
