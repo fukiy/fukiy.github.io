@@ -1,0 +1,49 @@
+# サイトの固定の文言(見出しやボタン)です。/ Fixed labels of the site.
+ja:
+  switch_label: 日本語
+  menu: メニュー
+  about_me: 自己紹介
+  cv: 履歴書 (CV)
+  education: 学歴
+  experience: 職歴
+  awards: 受賞歴
+  news: お知らせ
+  selected_publications: 主な業績
+  presentations: 学会発表・講演
+  invited: 招待
+  accepted: 採択済み
+  view_all: すべて見る
+  all_publications: 業績一覧
+  equal_contribution: 同等の貢献
+  corresponding_author: 責任著者
+  read_more: 続きを読む
+  no_posts: 記事は準備中です。
+  toc: 目次
+  last_updated: 最終更新
+  date_long: "%Y年%-m月%-d日"
+  date_short: "%-m月%-d日"
+  date_month: "%Y年%-m月"
+en:
+  switch_label: English
+  menu: Menu
+  about_me: About Me
+  cv: Curriculum Vitae
+  education: Education
+  experience: Experience
+  awards: Honors & Awards
+  news: News
+  selected_publications: Selected Publications
+  presentations: Presentations
+  invited: Invited
+  accepted: Accepted
+  view_all: view all
+  all_publications: All publications
+  equal_contribution: equal contribution
+  corresponding_author: corresponding author
+  read_more: Read more
+  no_posts: Posts are coming soon.
+  toc: Table of Contents
+  last_updated: Last updated
+  date_long: "%B %d, %Y"
+  date_short: "%b %d"
+  date_month: "%b %Y"

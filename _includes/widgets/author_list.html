@@ -1,3 +1,4 @@
+{%- include lang.html -%}
 {%- assign authors = include.authors -%}
 {%- assign has_eq_contrib = false -%}
 {%- assign has_corresponding = false -%}
@@ -25,7 +26,9 @@
 
     {%- assign info = site.data.authors[key] -%}
 
-    {%- if info['name'] -%}
+    {%- if info[name_key] -%}
+        {%- assign name = info[name_key] -%}
+    {%- elsif info['name'] -%}
         {%- assign name = info['name'] -%}
     {%- else -%}
         {%- assign name = key -%}
@@ -50,11 +53,11 @@
 {%- if has_eq_contrib or has_corresponding %}
 <mark>(
     {%- if has_eq_contrib -%}
-        * <i> equal contribution</i>
+        * <i> {{ t.equal_contribution }}</i>
     {%- endif -%}
     {%- if has_corresponding -%}
         {%- if has_eq_contrib -%}, {% endif -%}
-        <sup>#</sup> <i> corresponding author</i>
+        <sup>#</sup> <i> {{ t.corresponding_author }}</i>
     {%- endif -%}
 )</mark>
 {%- endif -%}

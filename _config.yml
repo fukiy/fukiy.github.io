@@ -13,7 +13,13 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-baseurl: "/academic-homepage" # the subpath of your site, e.g. /blog
+baseurl: "" # empty, because this site is served from the root of fukiy.github.io
+url: "https://fukiy.github.io"
+
+# Language of the pages at the site root ("/"). The other language lives in its own folder ("/en/").
+# To make English the default: set this to "en", rename the folder "en" to "ja",
+# and swap the "lang" and "title" lines between the pages in that folder and those at the root.
+default_lang: ja
 
 # Build settings
 markdown: kramdown

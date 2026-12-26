@@ -49,7 +49,9 @@
             icon.className = 'ai ai-semantic-scholar';
             icon.setAttribute('aria-hidden', 'true');
             link.appendChild(icon);
-            link.appendChild(document.createTextNode(` ${data.citationCount.toLocaleString()} citations`));
+            link.appendChild(document.createTextNode(document.documentElement.lang === 'ja'
+                ? ` 被引用数 ${data.citationCount.toLocaleString()}`
+                : ` ${data.citationCount.toLocaleString()} citations`));
             element.textContent = '';
             element.appendChild(link);
         });

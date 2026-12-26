@@ -1,0 +1,26 @@
+# 「連絡」ページの内容。_ja が日本語ページ、_en が英語ページ。何も付けなければ共通です。
+# url を書くと、name がリンクになります。
+# メールアドレスは、迷惑メール対策のため @ を [at] と書いています。
+- heading_ja: メール
+  heading_en: Email
+  items:
+  - name: "so1149ee [at] ed.ritsumei.ac.jp"
+  - name: "fuki.yokoyama.13 [at] gmail.com"
+- heading_ja: 所属
+  heading_en: Affiliation
+  items:
+  - name_ja: 立命館大学大学院 社会学研究科
+    name_en: Graduate School of Sociology, Ritsumeikan University
+- heading_ja: リンク
+  heading_en: Links
+  items:
+  - name: researchmap
+    url_ja: https://researchmap.jp/fyoko?lang=ja
+    url_en: https://researchmap.jp/fyoko?lang=en
+    detail: fyoko
+  - name: ORCID
+    url: https://orcid.org/0009-0000-7092-9825
+    detail: 0009-0000-7092-9825
+  - name: GitHub
+    url: https://github.com/fukiy
+    detail: fukiy

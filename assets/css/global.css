@@ -1,8 +1,15 @@
 @charset "utf-8";
 body {
-    font-family: "Lato", sans-serif;
+    font-family: "Lato", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
     font-weight: 400;
     padding-top: 5.0rem;
+}
+
+/* 見出しと左上の名前は明朝体 / Serif for headings and the site name */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.navbar-brand {
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -149,4 +156,12 @@ div.lazy {
     .carousel-indicators button {
         transition: none;
     }
+}
+
+/* Japanese glyphs have no true italics; keep dates and notes upright. */
+:lang(ja) .no-break em,
+:lang(ja) .no-break i,
+:lang(ja) mark i,
+:lang(ja) .footer i {
+    font-style: normal;
 }

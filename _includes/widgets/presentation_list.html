@@ -1,0 +1,16 @@
+{%- include lang.html -%}
+<h2 class="h4 pt-4" id="presentations">{{ t.presentations }}</h2>
+<div class="bg-white shadow-sm rounded-xl px-4 py-2">
+    {% for item in site.data.presentations %}
+    {% assign place = item[place_key] | default: item.place %}
+    <div class="py-3 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+        <div>
+            {{ item[title_key] | default: item.title }}
+            {% if item.invited %}<span class="badge badge-pill badge-publication badge-info">{{ t.invited }}</span>{% endif %}
+            {% if item.accepted %}<span class="badge badge-pill badge-publication badge-secondary">{{ t.accepted }}</span>{% endif %}
+        </div>
+        <div class="small"><i>{{ item[event_key] | default: item.event }}</i></div>
+        <div class="small text-muted">{% if place %}{{ place }}, {% endif %}{{ item[date_key] | default: item.date }}</div>
+    </div>
+    {% endfor %}
+</div>

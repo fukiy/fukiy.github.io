@@ -1,0 +1,29 @@
+# 「研究」ページの内容。_ja が日本語ページ、_en が英語ページ。何も付けなければ共通です。
+- heading_ja: 研究テーマ
+  heading_en: Research Themes
+  items:
+  - name_ja: 社会的投資と積極的労働市場政策への態度
+    name_en: Attitudes towards social investment and active labour market policies
+    detail_ja: 不安定労働者の態度と、制度などマクロな要因との関係
+    detail_en: How the attitudes of precarious workers relate to institutions and other macro-level factors
+  - name_ja: 日本型雇用システムと積極的労働市場政策
+    name_en: The Japanese employment system and active labour market policy
+    detail_ja: 雇用システムの内実に着目した、政策の制約についての考察
+    detail_en: How the underlying structure of the employment system constrains policy
+  - name_ja: 移民労働者に対する人々の態度
+    name_en: Public attitudes towards migrant workers
+    detail_ja: 台湾と日本を対象とした研究
+    detail_en: A study of Taiwan and Japan
+- heading_ja: 研究プロジェクト
+  heading_en: Research Projects
+  items:
+  - name: International Survey on Triple Transition (ISTT) Research
+    detail_ja: Yonsei University, Institute for Welfare State Research (IWSR)。統計分析のためのデータ準備を担当
+    detail_en: Yonsei University, Institute for Welfare State Research (IWSR). Data preparation for statistical analysis
+    date_ja: 2026年2月 〜 現在
+    date_en: Feb. 2026 - present
+- heading_ja: 研究キーワード
+  heading_en: Keywords
+  items:
+  - name_ja: 福祉国家、社会的投資、社会保障、比較社会政策、福祉社会学
+    name_en: Welfare state, social investment, social security, comparative social policy, welfare sociology

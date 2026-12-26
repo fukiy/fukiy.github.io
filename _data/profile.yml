@@ -1,58 +1,67 @@
-primary_name: "Your Name"
-secondary_name: ""
-navbar_name: "Your Name"
+# プロフィール / Profile (出典: https://researchmap.jp/fyoko)
+#
+# 名前の最後が _ja の項目は日本語ページ、_en の項目は英語ページに表示されます。
+# 何も付かない項目は両方のページで共通です。先頭に # がある行は表示されません。
+
+primary_name_ja: 横山 楓樹
+primary_name_en: Fuki Yokoyama
+navbar_name_ja: 横山 楓樹
+navbar_name_en: Fuki Yokoyama
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
+- name_ja: 立命館大学大学院 社会学研究科
+  name_en: Graduate School of Sociology, Ritsumeikan University
 
-
-email: "your@email.com"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
-twitter: your_twitter_id  # Do not include the '@' symbol
+# メールアドレスを載せるときは、次の行の # を外して書き換えてください。
+# email: "your@email.com"
+# cv_link_ja: /assets/files/cv_ja.pdf
+# cv_link_en: /assets/files/cv_en.pdf
+# gscholar: your-google-scholar-id
+github: fukiy
+orcid: 0009-0000-7092-9825
+researchmap: fyoko
+# twitter: your_twitter_id  # Do not include the '@' symbol
 # linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
 
 short_bio_text_justify: false
-short_bio: >-
-  <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
-  </p>
-  <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
-  </p>
+short_bio_ja: >-
+  <p>立命館大学大学院社会学研究科の大学院生です。専門は福祉社会学、比較福祉国家研究です。</p>
+  <p>福祉国家、社会的投資、社会保障、比較社会政策に関心があり、社会的投資や積極的労働市場政策に対する人々の態度を、不安定労働者と制度的要因に着目して研究しています。</p>
+short_bio_en: >-
+  <p>I am a graduate student at the Graduate School of Sociology, Ritsumeikan University, working in welfare sociology and comparative welfare state research.</p>
+  <p>My interests include the welfare state, social investment, social security, and comparative social policy. I study public attitudes towards social investment and active labour market policies, with a focus on precarious workers and institutional factors.</p>
 
-portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+# 写真を載せるときは、画像を assets/images/photos/ に置き、次の行の # を外してください。
+# portrait_url: /assets/images/photos/portrait.jpg
 
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
-  position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
-
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+- name_ja: 立命館大学大学院
+  name_en: Ritsumeikan University
+  position_ja: 社会学研究科 応用社会学専攻
+  position_en: Applied Sociology, Graduate School of Sociology
+  date_ja: 2025年4月 〜 現在
+  date_en: Apr. 2025 - present
+- name_ja: 立命館大学
+  name_en: Ritsumeikan University
+  position_ja: 産業社会学部 現代社会学科
+  position_en: Department of Social Sciences, College of Social Sciences
+  date_ja: 2021年4月 〜 2025年3月
+  date_en: Apr. 2021 - Mar. 2025
 
 awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+- name_ja: 2年次対象成績優秀者奨学金(立命館大学大学院)
+  name_en: Academic Excellence Scholarship for 2nd Year, Graduate School, Ritsumeikan University
+  date_ja: 2026年5月
+  date_en: May 2026
+- name_ja: リサーチプロポーザルコンテスト 敢闘賞(立命館大学大学院キャリアパス推進室)
+  name_en: Fighting-spirit Award, Research Proposal Contest, Graduate Student Career Path Support Center, Ritsumeikan University
+  date_ja: 2025年10月
+  date_en: Oct. 2025
+- name_ja: 岡本茂樹奨学金 奨励賞(立命館大学産業社会学部)
+  name_en: Encouragement Award, Shigeki Okamoto Scholarship, College of Social Sciences, Ritsumeikan University
+  date_ja: 2025年3月
+  date_en: Mar. 2025
+- name_ja: 1年次対象成績優秀者奨学金(立命館大学大学院)
+  name_en: Academic Excellence Scholarship for 1st Year of Enrollment, Graduate School, Ritsumeikan University
+  date_ja: 2024年7月
+  date_en: Jul. 2024
