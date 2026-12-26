@@ -1,5 +1,5 @@
 {%- include lang.html -%}
-<h2 class="h4 pt-4" id="presentations">{{ t.presentations }}</h2>
+<h2 class="h4 pt-4" id="presentations">{{ t.presentations }}{% if lang == 'ja' %}<span class="heading-en">{{ site.data.i18n.en.presentations | escape }}</span>{% endif %}</h2>
 <div class="bg-white shadow-sm rounded-xl px-4 py-2">
     {% for item in site.data.presentations %}
     {% assign place = item[place_key] | default: item.place %}
@@ -9,8 +9,8 @@
             {% if item.invited %}<span class="badge badge-pill badge-publication badge-info">{{ t.invited }}</span>{% endif %}
             {% if item.accepted %}<span class="badge badge-pill badge-publication badge-secondary">{{ t.accepted }}</span>{% endif %}
         </div>
-        <div class="small"><i>{{ item[event_key] | default: item.event }}</i></div>
-        <div class="small text-muted">{% if place %}{{ place }}, {% endif %}{{ item[date_key] | default: item.date }}</div>
+        <div class="small"><i{% if lang == "ja" and item.event_ja %} class="upright"{% endif %}>{{ item[event_key] | default: item.event }}</i></div>
+        <div class="small text-muted">{% if place %}{{ place }}, {% endif %}<span class="date">{{ item[date_key] | default: item.date }}</span></div>
     </div>
     {% endfor %}
 </div>

@@ -26,7 +26,7 @@
 
         {% if site.data.display.homepage.show_selected_publications %}
         {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-        {% capture pubs_title %}<i class="fas fa-star"></i> {{ t.selected_publications }}{% endcapture %}
+        {% capture pubs_title %}<i class="fas fa-star"></i> {{ t.selected_publications }}{% if lang == 'ja' %}<span class="heading-en">{{ site.data.i18n.en.selected_publications | escape }}</span>{% endif %}{% endcapture %}
         {%
         include widgets/publication_card.html
         publications=pubs
