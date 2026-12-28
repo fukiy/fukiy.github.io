@@ -1,0 +1,17 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%}
+Lists every published page and blog post for search engines. New pages are added automatically.
+Addresses leave out ".html" to match the canonical links in _layouts/default.html.
+{%- endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign listed_pages = site.pages | where: "layout", "default" | sort: "url" %}
+{%- for item in listed_pages %}
+  <url><loc>{{ item.url | remove: ".html" | absolute_url | xml_escape }}</loc></url>
+{%- endfor %}
+{%- for post in site.posts %}
+  <url><loc>{{ post.url | remove: ".html" | absolute_url | xml_escape }}</loc><lastmod>{{ post.date | date: "%Y-%m-%d" }}</lastmod></url>
+{%- endfor %}
+</urlset>
