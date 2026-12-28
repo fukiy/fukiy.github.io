@@ -16,6 +16,9 @@
 baseurl: "" # empty, because this site is served from the root of fukiy.github.io
 url: "https://fukiy.github.io"
 
+# Google Search Console の所有権確認用。消すと確認が外れます / Proves site ownership to Google; keep it.
+google_site_verification: "AvzHrl4Ow6qes2NflljEitk_Jh26WPwTkrQeZbcdEyE"
+
 # Language of the pages at the site root ("/"). The other language lives in its own folder ("/en/").
 # To make English the default: set this to "en", rename the folder "en" to "ja",
 # and swap the "lang" and "title" lines between the pages in that folder and those at the root.
