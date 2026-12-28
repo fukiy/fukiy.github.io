@@ -5,7 +5,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>{{ page.title }} - {{ site.data.profile[navbar_name_key] | default: site.data.profile.navbar_name }}</title>
+    <title>{% if page.search_title %}{{ page.search_title }}{% else %}{{ page.title }} - {{ site.data.profile[navbar_name_key] | default: site.data.profile.navbar_name }}{% endif %}</title>
     {% include search_meta.html %}
     {% include other_lang_url.html %}
     {% if has_translation %}

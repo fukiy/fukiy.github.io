@@ -25,6 +25,7 @@ A GitHub Pages (Jekyll) template for personal academic website. Click [here](htt
 | ブログ | `_posts/` | `lang: ja` か `lang: en` を書く。書かなければ両方に表示。翻訳どうしは同じ `ref` を付けると切り替えでつながる |
 | ギャラリー | `_showcase/` | ブログと同じく `lang` で出し分け |
 | 検索結果に出る紹介文 | 各ページの `.html`(例: `research.html`、`en/research.html`) | 先頭の `description` を書き換える。ブログ記事にも書ける |
+| ホームの検索結果・タブに出るタイトル | `index.html`、`en/index.html` | 先頭の `search_title` を書き換える |
 | 見出しやボタンの文言 | `_data/i18n.yml` | `ja` と `en` |
 
 メニューの順番や名前は `_data/navigation.yml` で変えられます。ギャラリーは、いまは非公開です。公開するときは、`showcase.html` と `en/showcase.html` の `published: false` の行を消し、`_data/navigation.yml` にメニューを追加してください。
